@@ -1,0 +1,63 @@
+.image1{
+    width: 14px
+}
+#search{
+  border-radius: 15px;
+  height: 28px;
+  background-image: url(./images/icons8-google-48.png);
+  background-repeat: no-repeat;
+  background-size: 24px;
+  padding: 2px;
+  padding-left: 30px;
+  background-color: rgb(245, 245, 254);
+}
+.image2{
+    margin-top: 5px;
+}
+hr{
+    margin-top: 0;
+    color:rgb(196, 190, 190)
+}
+p{
+    color:rgb(146, 143, 143);
+    text-align: right;
+    display:inline-flex;
+}
+#image3{
+width: 18px;
+display: inline-flex;
+}
+body{
+    margin: 0;
+}
+a{
+    color:rgb(188, 186, 186);
+}
+.text1{
+color:rgb(64, 64, 245);
+}
+h1{
+    margin-top: 150px;
+    display: inline-flex;
+    font-family:'Arial Unicode MS';
+    font-weight: 0;
+    font-size: 100px;
+}
+.text2{
+    color: rgb(251, 4, 4);
+}
+#text3{
+color:rgb(230, 230, 13)
+}
+#text4{
+    color: green;
+}
+input{
+    background-image: url(./images/icons8-search-30.png);
+    background-repeat: no-repeat;
+    background-size: 25px;
+     padding-left: 30px;
+      border-radius: 15px;
+      height: 35px;
+     
+}
